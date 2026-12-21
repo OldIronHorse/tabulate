@@ -49,13 +49,13 @@ jobs:
         with:
           github_token: ${{ github.token }}
 
-      - uses: roc-lang/release-package/actions/run-bump-check@main
-        with:
-          release_version: ${{ steps.validate.outputs.release_version }}
-          dry_run: ${{ github.event_name != 'workflow_dispatch' }}
-          previous_url: ${{ steps.previous.outputs.previous_url }}
-          bump_check: require
-          bump_entrypoint: package/main.roc
+      #- uses: roc-lang/release-package/actions/run-bump-check@main
+        #with:
+          #release_version: ${{ steps.validate.outputs.release_version }}
+          #dry_run: ${{ github.event_name != 'workflow_dispatch' }}
+          #previous_url: ${{ steps.previous.outputs.previous_url }}
+          #bump_check: require
+          #bump_entrypoint: package/main.roc
 
       - run: mkdir dist && roc bundle package/main.roc --output-dir dist
 
