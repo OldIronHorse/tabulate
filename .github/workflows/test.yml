@@ -25,10 +25,9 @@ jobs:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
       - uses: actions/checkout@v7
       - name: Install Roc
-        uses: roc-lang/setup-roc@v0.3.0
+        uses: roc-lang/setup-roc@19c9da4f0158ca74c4ac27d8999c17b5c2739cbf
         with:
-          version: nightly-new-compiler
-          nightly-tag: nightly-2026-10-09-258ab27
+          version: 0.1.0
       - name: Check the Roc version
         run: roc --version
       - name: Test library

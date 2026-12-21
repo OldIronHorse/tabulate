@@ -7,5 +7,5 @@
 package [
     Table,
 ] {
-    sfmt: "https://github.com/OldIronHorse/sfmt/releases/download/0.0.2/2c3gwzjDDu4nC866Y2exUPxaVBoADX6YMWL2asjjdcrw.tar.zst",
+    sfmt: "https://github.com/OldIronHorse/sfmt/releases/download/0.0.6/8Z4MpMTvxHxjEYzkVuGSUT3zSdAYNHawQYoiNnhQkbkx.tar.zst",
 }
